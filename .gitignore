@@ -1,0 +1,16 @@
+# Build artifacts
+build_server
+test_mcp
+build/
+*.o
+*.out
+*.dSYM/
+
+# Runtime / logs
+*.log
+sandbox_data/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
